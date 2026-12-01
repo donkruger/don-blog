@@ -47,9 +47,11 @@ A lot of the response from our community has been genuinely kind. Quite a few pe
   </figcaption>
 </figure>
 
-I started writing this feeling bullish about the rebrand. Then the incident arrived, halfway through. Watching the team come together and get through something that big, while client funds stayed safe, has only made me more bullish on the company.
+I actually started writing this blog post shortly after the rebrand. Then halfway through my writing, the cybersecurity incident arrived. It has been predominantly non-stop chaos for more than a week.
 
-But that is not where this story started.
+Watching the team come together and get through something so much bigger, while keeping everyone informed, has taken this blog post from being optimistic following a rebrand to being absolutely bullish on a company that can weather some of the hardest storms.
+
+So let me return to where this story started.
 
 The new EasyEquities UI went live recently, and there’s quite a bit more to it than meets the eye.
 
