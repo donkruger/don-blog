@@ -28,7 +28,7 @@ On Wednesday our team started noticing strange behaviour on the network. It beca
 
 I want to be clear about one thing, because it would be easy to assume the two are connected. This was not caused by the rebrand. The new interface and this incident are separate events. We have released [formal statements](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), including [SENS announcements](https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities/), corroborating this, and I won’t go into those here.
 
-I am not going to describe how it happened. What I will say is what I watched. The team responded in a way that the externally appointed cybersecurity specialists took the time to commend. Based on the investigation so far, no client funds have been lost.
+I am not going to describe how it happened. What I will say is what I watched. The team responded in a way that the externally appointed cybersecurity specialists took the time to commend.
 
 A lot of the response from our community has been genuinely kind. Quite a few people, looking in from the outside, have called it a masterclass in how to respond to a cybersecurity incident. Sometimes someone says a thing you remember for a lifetime. I think those words helped the team keep going a little longer. Through what were sleepless nights for many.
 
