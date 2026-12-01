@@ -30,6 +30,10 @@ I want to be clear about one thing, because it would be easy to assume the two a
 
 I am not going to describe how it happened. What I will say is what I watched. The team responded in a way that the externally appointed cybersecurity specialists took the time to commend.
 
+There is also an uncomfortable kind of opportunity inside all of this. I don’t imagine many South African fintechs get to experience a cybersecurity incident at this scale without significant losses, and then have the chance to rebuild slowly and deliberately.
+
+That pace has drawn scrutiny, understandably. But slow and steady has meant we could do more than remediate what went wrong. It has given us the opportunity to seriously strengthen the cybersecurity of the wider system. That is the kind of opportunity many companies only get when it is already too late.
+
 A lot of the response from our community has been genuinely kind. Quite a few people, looking in from the outside, have called it a masterclass in how to respond to a cybersecurity incident. Sometimes someone says a thing you remember for a lifetime. I think those words helped the team keep going a little longer. Through what were sleepless nights for many.
 
 <figure class="post-figure post-figure--stand">
