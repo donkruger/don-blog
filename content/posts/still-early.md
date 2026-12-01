@@ -28,6 +28,21 @@ On Wednesday our team started noticing strange behaviour on the network. It beca
 
 A lot of the response from our community has been genuinely kind. Quite a few people, looking in from the outside, have called it a masterclass in how to respond to a cybersecurity incident. Sometimes someone says a thing you remember for a lifetime. Those words helped the team keep going a little longer, through the sleepless nights.
 
+<figure class="post-figure post-figure--stand">
+  <img
+    src="/images/posts/digital-demons.webp"
+    alt="A gold figure with a sword stands in a shaft of light while sketched demons press in. The line underneath, attributed to Seneca, reads: a man becomes honorable when suffering gives him every excuse to fall, and he still chooses to stand."
+    width="1284"
+    height="1588"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>
+    <span class="post-figure__caption">The picture that has felt closest to the week.</span>
+    <span class="post-figure__credit">Illustration by <a href="https://www.youtube.com/@AfterSkool" rel="noopener noreferrer" target="_blank">After Skool</a>. The line is attributed to Seneca.</span>
+  </figcaption>
+</figure>
+
 I want to be clear about one thing, because it would be easy to assume the two are connected. This was not caused by the rebrand. The new interface and this incident are separate events. We have released [formal statements](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), including [SENS announcements](https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities/), corroborating this, and I won’t go into those here.
 
 I am not going to describe how it happened. What I will say is what I watched. The team responded in a way that the externally appointed cybersecurity specialists took the time to commend. Based on the investigation so far, no client funds have been lost.

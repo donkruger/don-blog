@@ -176,6 +176,10 @@
   padding: 0;
 }
 
+.post-figure--stand {
+  margin-bottom: var(--space-xl);
+}
+
 .post-figure img {
   width: 100%;
   border-radius: var(--radius);
