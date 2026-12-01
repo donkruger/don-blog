@@ -2,7 +2,7 @@
 title: EasyEquities, jou lekker ding!
 slug: still-early
 date: "2026-11-24"
-description: reflections on my fifth year at EasyEquities
+description: purging digital demons and reflecting on my fifth year at EasyEquities
 thumbnail: /images/posts/still-early.webp
 ogImage: /images/og/still-early.jpg
 tags:
@@ -24,7 +24,9 @@ Five years in, I feel I have worn the badge long enough to write about that more
 
 I’ll start by addressing the elephant in the room, though that is not what this blog is about.
 
-On Wednesday our team started noticing strange behaviour on the network. It became a cybersecurity incident. EasyEquities took the platform offline as a precaution, and I have been in the response, at the front of it, all week.
+On Wednesday our team started noticing strange behaviour on the network. It became a cybersecurity incident. EasyEquities took the platform offline as a precaution, and I have been in the response, at the front of it, for more than a week.
+
+A lot of the response from our community has been genuinely kind. Quite a few people, looking in from the outside, have called it a masterclass in how to respond to a cybersecurity incident. Sometimes someone says a thing you remember for a lifetime. Those words helped the team keep going a little longer, through the sleepless nights.
 
 I want to be clear about one thing, because it would be easy to assume the two are connected. This was not caused by the rebrand. The new interface and this incident are separate events. We have released [formal statements](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), including [SENS announcements](https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities/), corroborating this, and I won’t go into those here.
 
