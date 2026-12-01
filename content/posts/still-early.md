@@ -16,7 +16,7 @@ I recently realised I have friends and family who don’t really know all that m
 
 I find myself conveying bits and pieces, usually in passing. mainly explaining what my title as Head of Platform is all about and all the remark-worthy shenanigans we’ve been up to.
 
-I think this blog is also an opportunity to share what a year it has been in my professional life through the lens of what I hope are a few relatable reflections, and shining some light on the achievements that our team has worked hard on in 2026.
+So this is my attempt to share what a year it has been, and shine some light on the achievements our team has worked hard on in 2026.
 
 Five years in, I feel I have worn the badge long enough to write about that more personally.
 
@@ -25,6 +25,10 @@ Five years in, I feel I have worn the badge long enough to write about that more
 I’ll start by addressing the elephant in the room, though that is not what this blog is about.
 
 On Wednesday our team started noticing strange behaviour on the network. It became a cybersecurity incident. EasyEquities took the platform offline as a precaution, and I have been in the response, at the front of it, for more than a week.
+
+I want to be clear about one thing, because it would be easy to assume the two are connected. This was not caused by the rebrand. The new interface and this incident are separate events. We have released [formal statements](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), including [SENS announcements](https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities/), corroborating this, and I won’t go into those here.
+
+I am not going to describe how it happened. What I will say is what I watched. The team responded in a way that the externally appointed cybersecurity specialists took the time to commend. Based on the investigation so far, no client funds have been lost.
 
 A lot of the response from our community has been genuinely kind. Quite a few people, looking in from the outside, have called it a masterclass in how to respond to a cybersecurity incident. Sometimes someone says a thing you remember for a lifetime. Those words helped the team keep going a little longer, through the sleepless nights.
 
@@ -43,11 +47,9 @@ A lot of the response from our community has been genuinely kind. Quite a few pe
   </figcaption>
 </figure>
 
-I want to be clear about one thing, because it would be easy to assume the two are connected. This was not caused by the rebrand. The new interface and this incident are separate events. We have released [formal statements](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), including [SENS announcements](https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities/), corroborating this, and I won’t go into those here.
-
-I am not going to describe how it happened. What I will say is what I watched. The team responded in a way that the externally appointed cybersecurity specialists took the time to commend. Based on the investigation so far, no client funds have been lost.
-
 I started writing this feeling bullish about the rebrand. Then the incident arrived, halfway through. Watching the team come together and get through something that big, while client funds stayed safe, has only made me more bullish on the company.
+
+But that is not where this story started.
 
 The new EasyEquities UI went live recently, and there’s quite a bit more to it than meets the eye.
 
@@ -139,9 +141,7 @@ The new EasyEquities UI went live recently, and there’s quite a bit more to it
 
 Our feed has been a mixture of compliments, questions, bug reports and the occasional person who has decided a new font marks the end of civilisation.
 
-With that said though, I think it is receiving an overwhelmingly positive and well-deserved response.
-
-Sure, these things have a way of making everyone a design critic - but our new UI looks genuinely good.
+These things have a way of making everyone a design critic - but our new UI looks genuinely good, and the response has been overwhelmingly positive.
 
 That said, not every sharp reaction is a worthy design verdict. My colleague, Althea, correctly highlighted this well when she shared with me a [Fylom episode on redesign habit shock](https://fylom.com/e/wXT2LkzUjlim): after a major update, week one can look like a disaster even when the interface is better. As she put it, code ships in a day… users’ brains migrate over weeks.
 
@@ -174,7 +174,7 @@ I won’t nerd out about my geometry journal here. That is a blog post for anoth
 
 My point is simply that the new UI has that quality. The refinements just make sense. The colours hold together. A great many tiny decisions line up, and you can feel the order of it before you understand why.
 
-So I’ve decided to share some thoughts on why I’ve never been more bullish on EasyEquities.
+That visual confidence is where this reflection began, and why I started writing about being bullish. But the visual layer is only the most obvious part of what changed.
 
 (Bullish on the company, the mission and our ability to execute. This is not a nudge to buy our shares.)
 
@@ -186,15 +186,15 @@ There is new colour, new typography, a new illustration system and the whole thi
 
 EasyEquities, EasyCrypto, EasyProperties, EasyCredit and EasyProtect now feel like parts of the same universe.
 
-That is partly visual. The bit I care about more is I feel we’ve started embracing a very simple philosophy. less is more. It lines up with what I was getting at in [When Peyotes Bloom](/posts/closing-out-my-20s/) when I wrote about simple subtractions (less is very often more).
+The bit I care about more is I feel we’ve started embracing a very simple philosophy. less is more. It lines up with what I was getting at in [When Peyotes Bloom](/posts/closing-out-my-20s/) when I wrote about simple subtractions (less is very often more).
 
 Someone looking for life insurance should not have to guess what “EasyProtect” does. Someone looking for a home loan should be able to find “Get a home loan” without knowing that EasyMortgages exists.
 
 It sounds painfully obvious when you write it out like that. Sometimes putting the word Easy in front of something doesn’t always make it easier to understand.
 
-So I think that has inadvertently become one of the many wins in the rebrand.
-
 We are remembering who we are: a business pioneering a super investment app, a wealth-building tool for South Africans, and in due course a global audience.
+
+And that simplicity matters most when the thing you are making easier is investing.
 
 I spend a fair amount of time talking to people who were never really taught about finance.
 
@@ -226,6 +226,8 @@ There is almost something sacred about building in fintech with that horizon in 
 
 Part of our job is making investing accessible and then helping people understand what they are participating in (and why time matters).
 
+That is the promise. The app is one of the ways we make it real.
+
 The app now feels more cohesive while remaining familiar.
 
 …and I think that is particularly important (speaking from experience).
@@ -242,7 +244,7 @@ Althea’s art stopped me in my tracks. You can feel years of seeing and practis
 
 I feel it’s safe to assume that part of her life touched this launch. I just love knowing that this kind of eye exists inside the team. It speaks to the range of people now working together across product, engineering and design. Beyond working life, it has sparked a desire to have more art in my life altogether.
 
-That thinking reached twelve websites, a rebuilt support portal and every app in one coordinated launch. Teams across South Africa, Australia and the Philippines worked through the night to bring it over the line.
+That blend of product, engineering and design reached twelve websites, a rebuilt support portal and every app in one coordinated launch. Teams across South Africa, Australia and the Philippines worked through the night to bring it over the line.
 
 The teams have already polished the majority of the rough edges in a matter of hours. Unprecedented, and I continue to be impressed.
 
@@ -251,6 +253,8 @@ Some of what comes next will be real niggles. Some of it will be that migration 
 What excites me is that we’re unlocking an absolutely insane cadence in an environment of high complexity (it’s really not as easy as it looks from the outside).
 
 A roadmap that used to look like three years can suddenly start looking like a few months.
+
+That kind of pace did not appear from nowhere.
 
 ## Looking through the Telescope
 
@@ -274,6 +278,8 @@ The acquisition brought Telescope’s technology into the Group and Luc Pettett 
 
 They also arrived without the assumptions that naturally collect inside a company over time.
 
+That fresh perspective matters because speed is not only a technology problem. It is an organisational one.
+
 You can feel complexity collecting inside a company as it grows. There is always one more meeting, usually because a handover went wrong once and nobody remembers who is allowed to kill it.
 
 I had spoken about that same problem earlier in the year, when one of my former professors invited me back to the University of Pretoria to give [a guest lecture on Agile work](https://youtu.be/8TjvGYNMpTY) to his Honours class.
@@ -292,6 +298,8 @@ We’re still working through plenty of organisational complexity (obviously).
 
 Still, this launch proved that we can dismantle some of our own unnecessary bottlenecks - and that’s an achievement that I’m truly admiring - to a certain extent - and there is no easier way to put it - my flabbers are gasted.
 
+That is the feeling. The numbers give it a scoreboard.
+
 ## Three years
 
 That old Investment Management part of my brain still wants a scoreboard behind the word “bullish”.
@@ -308,6 +316,8 @@ As Charles put it, we did not cut our way there. We served a great many more peo
 
 This is of course my grossly oversimplified takeaway.
 
+The numbers matter because they turn all of this talk about momentum into something measurable. The next question is what we do with it.
+
 ## The next twelve months
 
 Today is mostly the skin. The journeys underneath are familiar (which was the point).
@@ -315,10 +325,6 @@ Today is mostly the skin. The journeys underneath are familiar (which was the po
 The bit I’m itching for is the next twelve months.
 
 Better journeys. Fewer dead ends between products. Less of that feeling that you have somehow wandered into a different Easy.
-
-It has also been a long year.
-
-A great many people worked hard, and ultimately we came together as a team and delivered value.
 
 Working for EasyEquities has been an incredible privilege thus far.
 
@@ -329,6 +335,8 @@ Five years ago I joined a very different business. The numbers above say as much
 Now we have to turn that pace into better experiences for the people who trust us with their money.
 
 That is why I’m bullish.
+
+It has also been a long year.
 
 For now, though, I’m starting to focus my sights on spending time with Ashton and Micky, friends, family and resting well over the December holidays. Kicking it in KZN, Southbroom. Yass.
 
