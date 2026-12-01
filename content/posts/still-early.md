@@ -22,11 +22,13 @@ Five years in, I feel I have worn the badge long enough to write about that more
 
 (I am not speaking for EasyEquities here. I am speaking as someone who has had the privilege of helping to build a part of it.)
 
+I actually started writing this blog post shortly after the new EasyEquities UI and rebrand went live. Then halfway through my writing, the cybersecurity incident arrived.
+
 I’ll start by addressing the elephant in the room, though that is not what this blog is about.
 
 On Wednesday our team started noticing strange behaviour on the network. It became a cybersecurity incident. EasyEquities took the platform offline as a precaution, and I have been in the response, at the front of it, for more than a week.
 
-I want to be clear about one thing, because it would be easy to assume the two are connected. This was not caused by the rebrand. The new interface and this incident are separate events. We have released [formal statements](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), including [SENS announcements](https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities/), corroborating this, and I won’t go into those here.
+The incident was not caused by the rebrand. We have confirmed that in [formal statements](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), including [SENS announcements](https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities/), and I won’t go into those here.
 
 I am not going to describe how it happened. What I will say is what I watched. The team responded in a way that the externally appointed cybersecurity specialists took the time to commend.
 
@@ -51,7 +53,7 @@ A lot of the response from our community has been genuinely kind. Quite a few pe
   </figcaption>
 </figure>
 
-I actually started writing this blog post shortly after the rebrand. Then halfway through my writing, the cybersecurity incident arrived. It has been predominantly non-stop chaos for more than a week.
+It has been predominantly non-stop chaos for more than a week.
 
 Watching the team come together and get through something so much bigger, while keeping everyone informed, has taken this blog post from being optimistic following a rebrand to being absolutely bullish on a company that can weather some of the hardest storms.
 
