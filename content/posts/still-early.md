@@ -30,6 +30,12 @@ On Wednesday our team started noticing strange behaviour on the network. It beca
 
 The incident was not caused by the rebrand. We have confirmed that in [formal statements](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), including [SENS announcements](https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities/), and I won’t go into those here.
 
+One misconception is worth clearing up though. A cyberattack on EasyEquities is not the same thing as assets disappearing from a crypto exchange.
+
+For whole shares and ETFs, clients are the beneficial owners, while the securities are held through FWT Nominees - a separate, ring-fenced company - in a securities account with a CSDP admitted to Strate. They are kept separate from EasyEquities’ own assets. Uninvested cash is also held separately in FWT Nominees’ bank account. Fractional Security Rights have a different legal structure and their own protections. [EasyEquities explains that custody structure in plain English here](https://support.easyequities.co.za/support/solutions/articles/5000620467-how-your-cash-and-investments-are-protected).
+
+That structure sits alongside controls such as verified withdrawal bank accounts, two-factor authentication and ongoing fraud monitoring. None of those controls makes a platform invulnerable. They do mean that a breach does not automatically become the loss of somebody’s life savings. The [latest SENS](https://resources.easyequities.co.za/securityincidentcomms/PurpleGroup_SENS_20261130.pdf) confirmed that no client funds were impacted, and we are continuing to strengthen those controls.
+
 I am not going to describe how it happened. What I will say is what I watched. The team responded in a way that the externally appointed cybersecurity specialists took the time to commend.
 
 There is also an uncomfortable kind of opportunity inside all of this. I don’t imagine many South African fintechs get to experience a cybersecurity incident at this scale without significant losses, and then have the chance to rebuild slowly and deliberately.
