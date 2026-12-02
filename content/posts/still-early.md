@@ -36,6 +36,8 @@ There is also an uncomfortable kind of opportunity inside all of this. I don’t
 
 That pace has drawn scrutiny, understandably. But slow and steady has meant we could do more than remediate what went wrong. It has given us the opportunity to seriously strengthen the cybersecurity of the wider system. That is the kind of opportunity many companies only get when it is already too late.
 
+Carel captured the balance better than I can in [a reflection he shared this week](https://cnandco.com/2026/12/02/leaving-x-not-the-conversation/): “An organisation’s past achievements do not excuse its present failures. Equally, its present failures do not invalidate everything it has achieved.”
+
 A lot of the response from our community has been genuinely kind. Quite a few people, looking in from the outside, have called it a masterclass in how to respond to a cybersecurity incident. Sometimes someone says a thing you remember for a lifetime. I think those words helped the team keep going a little longer. Through what were sleepless nights for many.
 
 <figure class="post-figure post-figure--stand">
