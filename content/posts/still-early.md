@@ -5,8 +5,8 @@ date: "2026-11-24"
 description: purging digital demons and reflecting on my fifth year at EasyEquities
 thumbnail: /images/posts/still-early.webp
 ogImage: /images/og/still-early.jpg
-audio: /audio/still-early-v2.mp3
-audioDuration: "18 min"
+audio: /audio/still-early-v3.mp3
+audioDuration: "21 min"
 tags:
   - essay
   - work

@@ -26,7 +26,7 @@ const prepareOnly = args.includes("--prepare-only");
 const fromTranscript = args.includes("--from-transcript");
 const voiceArg = args.find((arg) => arg.startsWith("--voice="));
 const versionArg = args.find((arg) => arg.startsWith("--version="));
-const voice = voiceArg?.split("=")[1] ?? "bm_fable";
+const voice = voiceArg?.split("=")[1] ?? "bm_george";
 const version = versionArg?.split("=")[1] ?? "v1";
 
 if (!slug) {

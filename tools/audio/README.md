@@ -29,7 +29,7 @@ To regenerate the transcript and audio together:
 npm run audio -- still-early
 ```
 
-The renderer uses the British male `bm_fable` voice and the full-precision
+The renderer uses the deeper British male `bm_george` voice and the full-precision
 model by default. Full precision avoids the NaN, rail-pinning, and muffled
 output that can occur in Kokoro's quantized model. Every generated WAV chunk is
 validated before encoding. Override the voice with `--voice=<voice-id>`. Output
