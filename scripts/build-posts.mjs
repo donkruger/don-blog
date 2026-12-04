@@ -24,6 +24,8 @@ marked.setOptions({ gfm: true, breaks: false });
  *   description: string;
  *   thumbnail: string;
  *   ogImage?: string;
+ *   audio?: string;
+ *   audioDuration?: string;
  *   tags?: string[];
  * }} PostMeta
  */
@@ -66,6 +68,8 @@ function loadPosts() {
       description: String(data.description ?? ""),
       thumbnail: String(data.thumbnail ?? ""),
       ogImage: data.ogImage ? String(data.ogImage) : undefined,
+      audio: data.audio ? String(data.audio) : undefined,
+      audioDuration: data.audioDuration ? String(data.audioDuration) : undefined,
       tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
       html,
       body: content,
@@ -94,11 +98,32 @@ function renderPost(template, post) {
     .replaceAll("<!-- DESCRIPTION -->", escapeHtml(post.description))
     .replaceAll("<!-- THUMBNAIL -->", escapeAttr(post.thumbnail))
     .replaceAll("<!-- DATE -->", escapeHtml(formatDate(post.date)))
+    .replaceAll("<!-- AUDIO -->", renderAudio(post))
     .replaceAll("<!-- CONTENT -->", post.html)
     .replaceAll("<!-- OG_IMAGE -->", escapeAttr(ogImage))
     .replaceAll("<!-- OG_URL -->", escapeAttr(ogUrl))
     .replaceAll("<!-- OG_DATE -->", escapeAttr(ogDate))
     .replaceAll("<!-- OG_MODIFIED -->", escapeAttr(ogModified));
+}
+
+function renderAudio(post) {
+  if (!post.audio) return "";
+
+  const duration = post.audioDuration
+    ? `<span class="post-audio__duration">${escapeHtml(post.audioDuration)}</span>`
+    : "";
+
+  return `
+          <section class="post-audio" aria-label="Audio version of ${escapeAttr(post.title)}">
+            <div class="post-audio__heading">
+              <span class="post-audio__label">Listen to this article</span>
+              ${duration}
+            </div>
+            <audio controls preload="metadata">
+              <source src="${escapeAttr(post.audio)}" type="audio/mpeg" />
+              Your browser does not support embedded audio.
+            </audio>
+          </section>`;
 }
 
 function escapeHtml(value) {

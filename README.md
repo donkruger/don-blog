@@ -23,11 +23,15 @@ date: "2026-09-15"
 description: One-sentence summary for the index and OG tags.
 thumbnail: /images/posts/your-slug.png
 ogImage: /images/og/your-slug.jpg
+audio: /audio/your-slug-v1.mp3
+audioDuration: "12 min"
 tags: [essay]
 ---
 ```
 
 Quote the `date` as a string so YAML does not parse it as a Date object.
+The audio fields are optional; when present, the post gets a native audio
+player above its body.
 
 2. Put the in-page thumbnail at `public/images/posts/your-slug.png`.
 3. Add a **1200×630** JPEG share image at `public/images/og/your-slug.jpg` (Facebook/LinkedIn/X best practice). Keep it under ~300KB.
@@ -44,6 +48,21 @@ npm run preview
 ```
 
 Output lands in `dist/` for Netlify.
+
+## Generate post audio
+
+Narration is generated locally and committed as a static MP3. It never runs in
+the Netlify build:
+
+```bash
+npm run audio:install
+npm run audio:prepare -- your-slug
+# Review content/audio/your-slug.txt, then:
+npm run audio:render -- your-slug
+```
+
+See [`tools/audio/README.md`](tools/audio/README.md) for voice selection and
+other details.
 
 ## Deploy (Netlify)
 

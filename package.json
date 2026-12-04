@@ -8,7 +8,11 @@
     "dev": "vite",
     "prebuild": "node scripts/build-posts.mjs",
     "build": "tsc && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "audio:install": "npm ci --prefix tools/audio",
+    "audio": "npm --prefix tools/audio run generate --",
+    "audio:prepare": "npm --prefix tools/audio run generate -- --prepare-only",
+    "audio:render": "npm --prefix tools/audio run generate -- --from-transcript"
   },
   "devDependencies": {
     "@types/node": "^22.13.10",
