@@ -72,11 +72,11 @@ if (!narration) {
 const workDir = mkdtempSync(join(tmpdir(), `don-blog-${slug}-`));
 
 try {
-  console.log(`Loading Kokoro-82M (q8, CPU) with voice ${voice}…`);
+  console.log(`Loading Kokoro-82M (fp32, CPU) with voice ${voice}…`);
   const tts = await KokoroTTS.from_pretrained(
     "onnx-community/Kokoro-82M-v1.0-ONNX",
     {
-      dtype: "q8",
+      dtype: "fp32",
       device: "cpu",
     },
   );
@@ -94,6 +94,7 @@ try {
   })) {
     const path = join(workDir, `${String(index).padStart(4, "0")}.wav`);
     await audio.save(path);
+    validateWav(path, text);
     files.push(path);
     index += 1;
     console.log(`[${index}] ${text}`);
@@ -124,7 +125,7 @@ try {
       "-i",
       concatPath,
       "-af",
-      "aeval=if(isnan(val(0))+isinf(val(0))\\,0\\,clip(val(0)\\,-0.98\\,0.98)),volume=0.85",
+      "alimiter=limit=0.9:attack=5:release=50:level=false",
       "-vn",
       "-ac",
       "1",
@@ -203,10 +204,7 @@ function createTranscript(post) {
     .replace(/\n\s*\n\s*\n+/g, "\n\n")
     .trim();
 
-  const spokenTitle = applyPronunciations(String(post.data.title));
-  const titleEnding = /[.!?]$/.test(spokenTitle) ? "" : ".";
-
-  return `${spokenTitle}${titleEnding}\n\n${applyPronunciations(text)}\n`;
+  return `${applyPronunciations(text)}\n`;
 }
 
 function applyPronunciations(text) {
@@ -241,6 +239,42 @@ function assertCommand(command) {
   } catch {
     throw new Error(`${command} is required to generate post audio.`);
   }
+}
+
+function validateWav(path, text) {
+  const wav = readFileSync(path);
+  let offset = 12;
+
+  while (offset + 8 <= wav.length) {
+    const chunkId = wav.toString("ascii", offset, offset + 4);
+    const chunkSize = wav.readUInt32LE(offset + 4);
+    const dataStart = offset + 8;
+
+    if (chunkId === "data") {
+      let peak = 0;
+      for (
+        let cursor = dataStart;
+        cursor + 4 <= dataStart + chunkSize;
+        cursor += 4
+      ) {
+        const sample = wav.readFloatLE(cursor);
+        if (!Number.isFinite(sample)) {
+          throw new Error(`Invalid audio sample generated for: ${text}`);
+        }
+        peak = Math.max(peak, Math.abs(sample));
+      }
+      if (peak > 4) {
+        throw new Error(
+          `Out-of-range audio peak (${peak.toFixed(3)}) generated for: ${text}`,
+        );
+      }
+      return;
+    }
+
+    offset = dataStart + chunkSize + (chunkSize % 2);
+  }
+
+  throw new Error(`Missing WAV data chunk for: ${text}`);
 }
 
 function formatDuration(seconds) {

@@ -5,14 +5,12 @@ date: "2026-11-24"
 description: purging digital demons and reflecting on my fifth year at EasyEquities
 thumbnail: /images/posts/still-early.webp
 ogImage: /images/og/still-early.jpg
-audio: /audio/still-early-v1.mp3
+audio: /audio/still-early-v2.mp3
 audioDuration: "18 min"
 tags:
   - essay
   - work
 ---
-
-<p class="post-read-time">Ten-minute read. This article will take ten minutes of your precious time.</p>
 
 I recently realised I have friends and family who don’t really know all that much about my working life.
 
@@ -59,7 +57,6 @@ A lot of the response from our community has been genuinely kind. Quite a few pe
   />
   <figcaption>
     <span class="post-figure__caption">The picture that has felt closest to the week.</span>
-    <span class="post-figure__credit">Illustration by <a href="https://www.youtube.com/@AfterSkool" rel="noopener noreferrer" target="_blank">After Skool</a>. The line is attributed to Seneca.</span>
   </figcaption>
 </figure>
 
