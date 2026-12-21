@@ -5,8 +5,6 @@ date: "2026-11-24"
 description: purging digital demons and reflecting on my fifth year at EasyEquities
 thumbnail: /images/posts/still-early.webp
 ogImage: /images/og/still-early.jpg
-audio: /audio/still-early-v3.mp3
-audioDuration: "21 min"
 tags:
   - essay
   - work
@@ -26,7 +24,7 @@ I actually started writing this blog post shortly after the new EasyEquities UI 
 
 I’ll start by addressing the elephant in the room, though that is not what this blog is about.
 
-On Wednesday our team started noticing strange behaviour on the network. It became a cybersecurity incident. EasyEquities took the platform offline as a precaution, and I have been in the response, at the front of it, for more than a week.
+Late last month, our team started noticing strange behaviour on the network. It became a cybersecurity incident. EasyEquities took the platform offline as a precaution, and I have been in the response, at the front of it, ever since.
 
 The incident was not caused by the rebrand. We have confirmed that in [formal statements](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), including [SENS announcements](https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities/), and I won’t go into those here.
 
@@ -42,7 +40,7 @@ There is also an uncomfortable kind of opportunity inside all of this. I don’t
 
 That pace has drawn scrutiny, understandably. But slow and steady has meant we could do more than remediate what went wrong. It has given us the opportunity to seriously strengthen the cybersecurity of the wider system. That is the kind of opportunity many companies only get when it is already too late.
 
-Carel captured the balance better than I can in [a reflection he shared this week](https://cnandco.com/2026/12/02/leaving-x-not-the-conversation/): “An organisation’s past achievements do not excuse its present failures. Equally, its present failures do not invalidate everything it has achieved.”
+Carel captured the balance better than I can in [a reflection he shared earlier this month](https://cnandco.com/2026/12/02/leaving-x-not-the-conversation/): “An organisation’s past achievements do not excuse its present failures. Equally, its present failures do not invalidate everything it has achieved.”
 
 A lot of the response from our community has been genuinely kind. Quite a few people, looking in from the outside, have called it a masterclass in how to respond to a cybersecurity incident. Sometimes someone says a thing you remember for a lifetime. I think those words helped the team keep going a little longer. Through what were sleepless nights for many.
 
@@ -56,17 +54,17 @@ A lot of the response from our community has been genuinely kind. Quite a few pe
     decoding="async"
   />
   <figcaption>
-    <span class="post-figure__caption">The picture that has felt closest to the week.</span>
+    <span class="post-figure__caption">The picture that has felt closest to these past few weeks.</span>
   </figcaption>
 </figure>
 
-It has been predominantly non-stop chaos for more than a week.
+It has been predominantly non-stop chaos for weeks.
 
 Watching the team come together and get through something so much bigger, while keeping everyone informed, has taken this blog post from being optimistic following a rebrand to being absolutely bullish on a company that can weather some of the hardest storms.
 
 So let me return to where this story started.
 
-The new EasyEquities UI went live recently, and there’s quite a bit more to it than meets the eye.
+The new EasyEquities UI went live just a day before all of that began, and there’s quite a bit more to it than meets the eye.
 
 <figure class="post-phone-gallery">
   <div
