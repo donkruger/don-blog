@@ -10,12 +10,6 @@ tags:
   - work
 ---
 
-Some of you know more about the [R80 cactus on my balcony](/posts/closing-out-my-20s/) than you do about what I’ve been up to at EasyEquities for the past five years.
-
-Some of you are related to me.
-
-In all fairness, I did go into quite a bit of detail about the cactus.
-
 I’ve come to realise that telling my friends and family I’m Head of Platform at EasyEquities is a remarkably effective way of explaining nothing about what I do for a living.
 
 You know that number you see when you open the EasyEquities app to check your total portfolio value? One of the microservices I look after works it out.
