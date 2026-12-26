@@ -1,8 +1,8 @@
 ---
 title: EasyEquities, jou lekker ding!
 slug: still-early
-date: "2026-11-24"
-description: Five years at EasyEquities and a question I thought I had a good answer to.
+date: "2026-12-27"
+description: A number I’m superstitious about, a December of firsts and a team I’ll never forget.
 thumbnail: /images/posts/still-early.webp
 ogImage: /images/og/still-early.jpg
 tags:
@@ -10,25 +10,37 @@ tags:
   - work
 ---
 
-I’ve come to realise that telling my friends and family I’m Head of Platform at EasyEquities is a remarkably effective way of explaining nothing about what I do for a living.
+I don’t tell many people about my superstition around the number 27. I wouldn’t consider myself a particularly superstitious person either.
 
-So let me try again.
+But sometimes life gives us an opportunity to attach meaning to things.
 
-You know that number you see when you open the EasyEquities app to check your total portfolio value? One of the microservices I look after works it out.
+I once lost someone very dear to me when she was 27. I won’t go into the details, but I always think fondly of her.
 
-If you’ve ever made an instant deposit and gone looking for a particular share or ETF to buy, you’ve used two other important parts of the platform my team and I look after.
+I know there’s probably some stigma around the word “manifesting”. I do feel, though, that I’ve taken what was once a source of pain and turned it into something positive. When I see the number now, I find myself reflecting on life, death and loss, and somehow I come away grateful.
 
-The peculiar thing about my job is that I can explain in excruciating detail how we arrive at your portfolio value.
+So I’m sharing this on the 27th of December, as we head into 2027. My wife, Micky, also turned 27 this month.
 
-I haven’t the foggiest idea what you’re saving for.
+(I did pick the date. I can’t take credit for the other two.)
 
-## The first draft
+## A December of firsts
 
-I started writing this on 24 November, five years into my time at EasyEquities. Our teams in South Africa, Australia and the Philippines had worked through the night to launch our new look across twelve websites, a rebuilt support portal and every app.
+We’ve been on holiday in Southbroom, on the KZN South Coast. My mom and Gran joined us for ten days and got to know our son, Ash, in these very fleeting moments of him being a newborn.
 
-I was so chuffed with how lekker the app looked that I took a few screenshots to show you.
+Gran is 90. It was her first time on the KZN coast.
 
-My life’s savings are invested through EasyEquities, by the way. That’s my portfolio in the first screenshot. You’ll notice there’s a limit to how personal I’m willing to get on this blog.
+Lovness, our domestic helper and an absolute blessing in our lives, came down with us too. I was so pleased to find out that she was seeing the ocean for the first time.
+
+And so was Ash. (He’s doing well, I’m pleased to report.)
+
+They say it takes a tribe to raise a child. I’ve watched ours take turns with him so that Micky and I could catch a break from the demands of early parenthood.
+
+It wasn’t the only tribe I leaned on this year.
+
+## The post I meant to write
+
+I started writing this in November, when our team at EasyEquities was putting in sleepless nights to get the rebrand live. It was going to be about how great the new app looks.
+
+Which it really does.
 
 <figure class="post-phone-gallery">
   <div
@@ -116,52 +128,94 @@ My life’s savings are invested through EasyEquities, by the way. That’s my p
   </figcaption>
 </figure>
 
-The very next day we had to take the app offline following an unrelated [cybersecurity incident](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026).
+I think many people underappreciate what sits behind those screens. Teams in South Africa, Australia and the Philippines brought twelve websites, a rebuilt support portal and every app into one look, and launched them together.
 
-We spend a fair amount of time in the investment industry encouraging people to put money away for ten, twenty, thirty years.
+I’d also written a good deal about Althea, Telescope’s Head of Product, after discovering that she’s [an incredible artist](https://www.instagram.com/altheaschutte/). My flabbers were gasted. It’s lovely having an artist’s eye on the team, and I think you can see it in the app.
 
-What if the week we were offline was the week you’d spent all those years saving for?
+We launched on 24 November.
 
-Knowing your money was accounted for would have been of little consolation if you needed it in your bank account that Friday.
+The very next day, we had to take the app offline.
 
-Which makes me all the more grateful to those of you who took the time to send us a kind message. I think you kept us going a little longer.
+## No playbook
 
-I remember sitting on my sofa at home after nine consecutive days of 16- to 20-hour shifts. It had finally sunk in that we’d opened the app up again.
+Many details about our cybersecurity incident [have been published](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), and I’m not writing about what happened.
 
-I leant back, let out one massive sigh of relief and thought to myself…
+I will say that it came at a time when companies across the globe are being attacked left, right and centre. If you haven’t read about ARTEX, I recommend looking into it. It’s an AI tool intended for authorised security testing, and in November [the FBI warned](https://www.ic3.gov/CSA/2026/261113.pdf) that attackers were using it against organisations around the world. (I mention it for context. I’m not saying it’s what hit us.)
+
+This is the new reality of building sensitive software. In many ways, it’s fighting AI with AI.
+
+In May, I gave [a guest lecture](https://youtu.be/8TjvGYNMpTY) to an Honours class at the University of Pretoria about Agile work and the kinds of problems it suits. Some problems are complicated. Some are complex. And then there’s chaos, for which one of my examples was, of all things, a cyberattack.
+
+“There’s no playbook, strictly speaking, for how to respond to a cybersecurity attack,” I told them. “So, you do what you can. You try and create order and you basically solve these problems on demand.”
+
+Six months later, I got to find out how true that was.
+
+For more than ten consecutive days, we worked 16- to 20-hour shifts against a threat that was, at first, largely unknown to us. While some of us worked on systems, others were dealing with stakeholders and regulators.
+
+People didn’t ask questions. They put their heads down and solved one problem after the next until we could bring our systems back up securely.
+
+I’ve been calling it purging digital demons.
+
+<figure class="post-figure post-figure--stand">
+  <img
+    src="/images/posts/digital-demons.webp"
+    alt="A gold figure with a sword stands in a shaft of light while sketched demons press in. The line underneath, attributed to Seneca, reads: a man becomes honorable when suffering gives him every excuse to fall, and he still chooses to stand."
+    width="1284"
+    height="1588"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>
+    <span class="post-figure__caption">Those ten-odd days in a picture.</span>
+  </figcaption>
+</figure>
+
+I think it was, in many ways, a masterclass in responding to a crisis. I’m biased, of course, but external cybersecurity specialists saw it that way too.
+
+EasyEquities has reported that no client money was paid out to the attacker and no assets left the platform. I know it was still a very long week for anyone who needed to get to their money. To those of you who sent us a kind message anyway, thank you. You kept us going a little longer.
+
+When it finally sank in that we’d opened the app up again, I was sitting on my sofa at home. I leant back, let out one massive sigh of relief and thought to myself…
 
 *What a team!*
 
 I got goosebumps.
 
-I wish it were as easy to introduce you to the people I spent those nine days with as it is to show you three screenshots. You’d understand why I’m so optimistic about the next five years at EasyEquities.
+You form a special kind of bond with people when you get through a crisis together. I gave it everything I had, alongside a team who did the same, and it left me with a deep sense of satisfaction in what I do for a living. We also came away with live battle experience that I don’t think many people in our industry ever get.
 
-## Ten days in Southbroom
+I’ll remember it for the rest of my life. It almost makes me shed a tear.
 
-It’s all very well for me to wonder what you’re saving for. I suspect if you’d asked me the same question a few weeks ago I’d have said “financial independence” and felt quite satisfied with my answer.
+It’s also a very cool tech tale. Ash is going to hear it more than once.
 
-Which, I’ve just realised, is about as descriptive as “Head of Platform”.
+## Fresh eyes
 
-Financial independence to do *what*, Don?
+There’s something special about watching people see, for the first time, what you’ve been looking at for years.
 
-I’ve spent the better part of the last two weeks in Southbroom with Micky and Ash. My mom and Gran joined us for ten days.
+It was true of Gran, Lovness and the ocean. It’s been true of Telescope and our app.
 
-Four generations of us on the KZN South Coast.
+I’ve worked across the EasyEquities frontends for many years, so I can probably appreciate what they’ve done more than most. They arrived without our biases and bulldozed through problems we were convinced needed much bigger solutions. They’ve unified our user interfaces and challenged how we go about building software, which we’ll need if we want to stay competitive in South African and global fintech.
 
-Gran is 90 and had never been down to this part of the world. The whole tropical affair was as new to her as it was to Ash.
+After everything that’s happened this year, it still feels very much like the beginning for EasyEquities.
 
-When you’ve just had a baby you find yourself making quite a fuss over all his firsts. It hadn’t occurred to me that one of Ash’s firsts would be one of Gran’s too.
+There are many challenges ahead. But I’m confident we’ll have the patience to listen to the right people, and make the right decisions, to deliver a world-class investment experience.
 
-It was also Micky’s first Christmas as a mom. She recently turned 27.
+(I’m speaking for myself here, and this is not a nudge to buy our shares.)
 
-I’m a little superstitious about that number. Somebody very dear to me died at 27 and I’ve tried for a long time to look at it in a different light.
+## The end of an era
 
-I quite like what I get to associate it with now.
+On 1 December, while we still had our heads down, Warren Buffett died. He was 96.
 
-And here I am, sharing this on the 27th of December, a few days shy of 2027.
+The greatest of all time, if you ask me.
 
-(I did have a say in one of those dates.)
+I studied investment management, and to me he’s one of the pillars separating investing from gambling. He once [described speculation](https://berkshirehathaway.com/2000ar/2000letter.html) as an activity “in which the focus is not on what an asset will produce but rather on what the next fellow will pay for it”.
 
-So, what am I saving for?
+He helped show that investing could be treated as a science.
 
-Amongst other things… another ten days like those.
+We’ve made it very easy to buy a share. I think our app hardly scratches the surface of giving people the science to decide whether they should.
+
+That’s what I’d like to help bring front and centre next year.
+
+It’s a familiar feeling, losing someone and wanting to make something good out of what they left you with.
+
+Here’s to 2027.
+
+I’ve got a good feeling about that number.
