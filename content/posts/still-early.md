@@ -2,7 +2,7 @@
 title: EasyEquities, jou lekker ding!
 slug: still-early
 date: "2026-11-24"
-description: purging digital demons and reflecting on my fifth year at EasyEquities
+description: What I actually do all day, and the week everybody noticed
 thumbnail: /images/posts/still-early.webp
 ogImage: /images/og/still-early.jpg
 tags:
@@ -10,39 +10,47 @@ tags:
   - work
 ---
 
-I recently realised I have friends and family who don’t really know all that much about my working life.
+*First published on 24 November 2026. Rewritten, and cut down a lot, in December.*
 
-I find myself conveying bits and pieces, usually in passing. mainly explaining what my title as Head of Platform is all about and all the remark-worthy shenanigans we’ve been up to.
+Ask my friends and family what I do for a living and you’ll probably hear “something at EasyEquities”.
 
-So this is my attempt to share what a year it has been, and shine some light on the achievements our team has worked hard on in 2026.
+That’s on me. “Head of Platform” explains nothing.
 
-Five years in, I feel I have worn the badge long enough to write about that more personally.
+So here is my best attempt. I help look after the part of EasyEquities you’re not supposed to think about. You open the app, buy a small piece of Amazon, close it and get on with your day. If you never wondered how that worked, we did our job.
 
-(I am not speaking for EasyEquities here. I am speaking as someone who has had the privilege of helping to build a part of it.)
+Then, on 25 November, everybody wondered.
 
-I actually started writing this blog post shortly after the new EasyEquities UI and rebrand went live. Then halfway through my writing, the cybersecurity incident arrived.
+(I’m speaking for myself here, not for EasyEquities.)
 
-I’ll start by addressing the elephant in the room, though that is not what this blog is about.
+## So, what happened?
 
-Late last month, our team started noticing strange behaviour on the network. It became a cybersecurity incident. EasyEquities took the platform offline as a precaution, and I have been in the response, at the front of it, ever since.
+Our new look went live on 24 November and I had started writing a very cheerful post about it. A day later we found unauthorised access to our cloud environment.
 
-The incident was not caused by the rebrand. We have confirmed that in [formal statements](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), including [SENS announcements](https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities/), and I won’t go into those here.
+We shut the attacker out and took the platforms offline ourselves while we checked everything. The core platforms were back by 2 December.
 
-One misconception is worth clearing up though. A cyberattack on EasyEquities is not the same thing as assets disappearing from a crypto exchange.
+**Was it the rebrand?** No. The timing was just spectacularly bad.
 
-For whole shares and ETFs, clients are the beneficial owners, while the securities are held through FWT Nominees - a separate, ring-fenced company - in a securities account with a CSDP admitted to Strate. They are kept separate from EasyEquities’ own assets. Uninvested cash is also held separately in FWT Nominees’ bank account. Fractional Security Rights have a different legal structure and their own protections. [EasyEquities explains that custody structure in plain English here](https://support.easyequities.co.za/support/solutions/articles/5000620467-how-your-cash-and-investments-are-protected).
+**Is my money safe?** Based on the investigation so far, yes. No client money was paid out to the attacker and no assets left the platform. Whole shares and ETFs are [held separately from EasyEquities’ own assets](https://support.easyequities.co.za/support/solutions/articles/5000620467-how-your-cash-and-investments-are-protected), and client positions were matched against the custodian’s records. My own life’s savings live in there too, so this one is personal.
 
-That structure sits alongside controls such as verified withdrawal bank accounts, two-factor authentication and ongoing fraud monitoring. None of those controls makes a platform invulnerable. They do mean that a breach does not automatically become the loss of somebody’s life savings. The [latest SENS](https://resources.easyequities.co.za/securityincidentcomms/PurpleGroup_SENS_20261130.pdf) confirmed that no client funds were impacted, and we are continuing to strengthen those controls.
+**Was anybody affected?** Potentially, yes. The estimate is 0.015% of about 3.2 million registered accounts, and those clients are being told directly. It’s a tiny percentage. It’s also hundreds of real people.
 
-I am not going to describe how it happened. What I will say is what I watched. The team responded in a way that the externally appointed cybersecurity specialists took the time to commend.
+**Why did it take a week?** Keys, passwords and credentials had to be reset, the login service rebuilt and every connection reissued before the doors could open again. Slow was the responsible option.
 
-There is also an uncomfortable kind of opportunity inside all of this. I don’t imagine many South African fintechs get to experience a cybersecurity incident at this scale without significant losses, and then have the chance to rebuild slowly and deliberately.
+The official version [lives here](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), so I’ll leave the rest to it.
 
-That pace has drawn scrutiny, understandably. But slow and steady has meant we could do more than remediate what went wrong. It has given us the opportunity to seriously strengthen the cybersecurity of the wider system. That is the kind of opportunity many companies only get when it is already too late.
+## What was that like?
 
-Carel captured the balance better than I can in [a reflection he shared earlier this month](https://cnandco.com/2026/12/02/leaving-x-not-the-conversation/): “An organisation’s past achievements do not excuse its present failures. Equally, its present failures do not invalidate everything it has achieved.”
+In May I stood in front of an Honours class at the University of Pretoria and [told them](https://youtu.be/8TjvGYNMpTY) there is, strictly speaking, no playbook for a cyberattack. You do what you can, you try to create order, and you solve problems as they land.
 
-A lot of the response from our community has been genuinely kind. Quite a few people, looking in from the outside, have called it a masterclass in how to respond to a cybersecurity incident. Sometimes someone says a thing you remember for a lifetime. I think those words helped the team keep going a little longer. Through what were sleepless nights for many.
+An easy thing to say with eight Cadburys on the table.
+
+Six months later I got to test the theory. For me it was nine days in a row of 16- to 20-hour shifts, and I was far from the only one.
+
+Then I was on my sofa at home. The digital demons were out and the app was open again. I leaned back, let out one massive sigh of relief and thought, “What a team!”
+
+I got goosebumps.
+
+We also had help. Kind messages kept arriving from people looking in from the outside. I think they kept the team going a little longer. If you sent one, thank you. And if you’ve ever wondered whether a short message to somebody having a hard week makes any difference, it does.
 
 <figure class="post-figure post-figure--stand">
   <img
@@ -58,13 +66,11 @@ A lot of the response from our community has been genuinely kind. Quite a few pe
   </figcaption>
 </figure>
 
-It has been predominantly non-stop chaos for weeks.
+[Carel wrote](https://cnandco.com/2026/12/02/leaving-x-not-the-conversation/) that “an organisation’s past achievements do not excuse its present failures. Equally, its present failures do not invalidate everything it has achieved.”
 
-Watching the team come together and get through something so much bigger, while keeping everyone informed, has taken this blog post from being optimistic following a rebrand to being absolutely bullish on a company that can weather some of the hardest storms.
+I’m holding on to both halves of that. The first half is the one worth rereading.
 
-So let me return to where this story started.
-
-The new EasyEquities UI went live just a day before all of that began, and there’s quite a bit more to it than meets the eye.
+## Why was I so cheerful about a new look?
 
 <figure class="post-phone-gallery">
   <div
@@ -152,207 +158,66 @@ The new EasyEquities UI went live just a day before all of that began, and there
   </figcaption>
 </figure>
 
-Our feed has been a mixture of compliments, questions, bug reports and the occasional person who has decided a new font marks the end of civilisation.
+Because the best part of it is what we’re taking away.
 
-These things have a way of making everyone a design critic - but our new UI looks genuinely good, and the response has been overwhelmingly positive.
+Someone looking for a home loan should be able to find “Get a home loan” without knowing that EasyMortgages exists. Painfully obvious when you write it out like that. But putting the word Easy in front of something doesn’t always make it easier to understand.
 
-That said, not every sharp reaction is a worthy design verdict. My colleague, Althea, correctly highlighted this well when she shared with me a [Fylom episode on redesign habit shock](https://fylom.com/e/wXT2LkzUjlim): after a major update, week one can look like a disaster even when the interface is better. As she put it, code ships in a day… users’ brains migrate over weeks.
+I wrote about simple subtractions in [When Peyotes Bloom](/posts/closing-out-my-20s/). Back then it was our TV and my mother’s garage. Turns out it works on an app too.
 
-The land of software and UI/UX often gets me thinking...
+Did everybody love it? No. The occasional person decided a new font marks the end of civilisation. My colleague Althea put it best: code ships in a day… users’ brains migrate over weeks.
 
-More than that. Deliberating...
+And yes, for now it’s mostly a new skin. The journeys underneath were built by teams who were hard at work long before this launch. What got me was how it went out the door: twelve websites, a rebuilt support portal and every app, in one go, by teams in South Africa, Australia and the Philippines.
 
-UI, UX, UI, UX - product product product. Terms I obviously hear a lot.
+My flabbers were gasted.
 
-I think I can comfortably (and somewhat controversially) say I absolutely do not agree with how often people say “beauty is subjective”... least of all when it comes to UI.
+## How does a big company pull that off?
 
-I think beauty is predominantly objective. Beauty is structure (or a considered lack of it). Fractals. Pattern. The things we keep finding ourselves drawn to.
+Usually it doesn’t.
 
-Personal taste moves us around at the edges, obviously, but humans reach consensus on what is beautiful far more often than that little phrase allows. [Researchers studying facial attractiveness found surprisingly high agreement across ten different cultures](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0225549), and the wider body of work keeps returning to proportion, symmetry and how fluently our brains can process what we see.
+Put three people in a room and there are three lines of communication between them. Put ten in and there are forty-five. Good ideas end up travelling through so many meetings and handovers that the problem has changed before the solution arrives.
 
-There is structure hiding underneath beauty. Ratios. Balance. Mathematics.
+We look after people’s money, so some of that friction has to stay (I’m not about to argue against controls after November). The difficult bit is noticing when a control stopped protecting a client and simply became part of the furniture.
 
-<figure class="post-figure post-figure--phi">
-  <img
-    src="/images/posts/golden-ratio.svg"
-    alt="Golden ratio rectangle with a Fibonacci spiral, drawn in Easy brand colours"
-    width="661"
-    height="300"
-    loading="lazy"
-    decoding="async"
-  />
-</figure>
+That’s why I think acquiring Telescope AI will turn out to be pivotal. We got their technology. We also got a small Australian team who hadn’t yet learnt which of our habits were supposed to be permanent.
 
-I won’t nerd out about my geometry journal here. That is a blog post for another time.
+A small team can remind a big one how to move. A big one knows what you’re not allowed to break. Somebody’s life savings, for one.
 
-My point is simply that the new UI has that quality. The refinements just make sense. The colours hold together. A great many tiny decisions line up, and you can feel the order of it before you understand why.
+## Am I still bullish?
 
-That visual confidence is where this reflection began, and why I started writing about being bullish. But the visual layer is only the most obvious part of what changed.
+Yes. (On the company and its people. This is not a nudge to buy our shares.)
 
-(Bullish on the company, the mission and our ability to execute. This is not a nudge to buy our shares.)
+Three years ago Easy Group lost R44 million. This year it made R161 million. That was for the year to the end of August, so it can’t tell you what November cost us. It does tell you what kind of shape we were in when it arrived.
 
-## What actually changed
+But the numbers aren’t really the reason. That moment on the sofa is a big part of it. The rest is time.
 
-Visually, yes, this is a rebrand.
+Every now and then somebody tells me investing is just gambling. I can see it from a distance. A phone screen and a moving number.
 
-There is new colour, new typography, a new illustration system and the whole thing feels much more considered.
+The difference is time. Gambling wants you back tonight. Investing would like to be left alone for thirty years (and I’d be wary of anybody who promises you a shortcut).
 
-EasyEquities, EasyCrypto, EasyProperties, EasyCredit and EasyProtect now feel like parts of the same universe.
+I own a Peyote the size of a marble that may only flower when I’m sixty, so I’ve made my peace with slow.
 
-The bit I care about more is I feel we’ve started embracing a very simple philosophy. less is more. It lines up with what I was getting at in [When Peyotes Bloom](/posts/closing-out-my-20s/) when I wrote about simple subtractions (less is very often more).
+Trust grows on that same clock. In November we asked people for a lot of it all at once. Now we earn it the slow way: say what happened, fix it, and then do what we said we’d do, for years.
 
-Someone looking for life insurance should not have to guess what “EasyProtect” does. Someone looking for a home loan should be able to find “Get a home loan” without knowing that EasyMortgages exists.
+## Did I get some rest?
 
-It sounds painfully obvious when you write it out like that. Sometimes putting the word Easy in front of something doesn’t always make it easier to understand.
+I did. About two weeks of it, in Southbroom with Micky and Ash. Yass.
 
-We are remembering who we are: a business pioneering a super investment app, a wealth-building tool for South Africans, and in due course a global audience.
+My mom and my gran joined us for ten days. Gran is ninety and had never been to the KZN coast, so the tropical air was completely new to her.
 
-And that simplicity matters most when the thing you are making easier is investing.
+She got to experience it with Ash. One of them is ninety, the other is still counting in weeks, and both were seeing it for the first time.
 
-I spend a fair amount of time talking to people who were never really taught about finance.
+I’ve thought about that more than I’ve thought about work. What a privilege.
 
-Those conversations are rarely about indifference. They are usually about trying to make sense of something that was never properly explained... and I think commonly reaching for the nearest comparison that feels true.
+## And 2027?
 
-And every now and then somebody compares investing to gambling.
+I’m a little superstitious about the number 27.
 
-I can see how the two get conflated from a distance. If all you notice is a phone screen and a moving number, they can look uncomfortably similar.
+I lost somebody dear to me when they were 27, and I’ve tried to look at that number in a different light ever since.
 
-Side note: is it just me, or do gambling billboards have a sixth sense for neighbourhoods that are already deteriorating?
+Lately it has been turning up in good places. Micky just turned 27. I’m sharing this on the 27th. And next year has it built in.
 
-That bothers me.
+I know it’s only a number. It still feels important to me, so I’m choosing to take it as a good sign.
 
-EasyEquities stands for something very different.
+My wish for the year is a modest one. A few months ago I wrote that boredom is a powerful commodity, and I’d like the platform to be wonderfully boring. You open the app, you do your thing, you close it, and you don’t think about us at all.
 
-Investing, at least to me, is about ownership, patience and compounding. The point is to build wealth over time. There is an entire academic discipline and professional industry behind it (my first academic path was Investment Management, so bear with me as I lightly jump into some of the numbers).
-
-That long-run framing is one of the things my professors at university drilled into me early, and it has stayed.
-
-It is not always a cheerful thing to write about heading into year-end with a little blood in the markets (especially in US tech) and with plenty of portfolios feeling the sting. Mine included.
-
-If you are on that investment journey and the recent volatility has hurt, I hope it helps a little to know the feeling is shared. My own investing happens through EasyEquities itself, which makes the whole thing oddly intimate. I help build the app, and my life’s savings live inside it as a customer.
-
-The lesson was never that markets only go up. It was that time is the quiet variable that does most of the work, and that compounding only starts to look like magic on the scale of decades.
-
-That is also how I tend to think about EasyEquities and its people: as pillars of an institution that should still be standing in South Africa, and beyond, long after any single year of market weather. We have very good people. That showed up again recently in our staff awards, and I am glad we take the time to acknowledge hard work properly.
-
-There is almost something sacred about building in fintech with that horizon in mind. People are here on the scale of decades, because that is what it takes to operate a system with a responsibility this great. We sometimes joke about being “lifers” in the office... and for a product built on compounding, half the joke is that it is not really a joke.
-
-Part of our job is making investing accessible and then helping people understand what they are participating in (and why time matters).
-
-That is the promise. The app is one of the ways we make it real.
-
-The app now feels more cohesive while remaining familiar.
-
-…and I think that is particularly important (speaking from experience).
-
-We’ve reskinned existing journeys. We haven’t suddenly created a collection of new ones. A lot of good UI/UX thinking was already in place - set down by teams who were hard at work long before Telescope arrived - and this launch built on that foundation rather than starting from scratch.
-
-Our Telescope team’s philosophy behind the work is simple and powerful: clear in what it shows, warm in how it feels and unmistakably Easy.
-
-I only recently discovered that Althea, Telescope’s Head of Product, is also an artist. Her work completely blew me away when I got curious enough to take a gander at [her Instagram](https://www.instagram.com/altheaschutte/).
-
-In 2026, raw coding ability on its own no longer impresses me the way it once did. Code is becoming abundant.
-
-Althea’s art stopped me in my tracks. You can feel years of seeing and practising sitting behind it.
-
-I feel it’s safe to assume that part of her life touched this launch. I just love knowing that this kind of eye exists inside the team. It speaks to the range of people now working together across product, engineering and design. Beyond working life, it has sparked a desire to have more art in my life altogether.
-
-That blend of product, engineering and design reached twelve websites, a rebuilt support portal and every app in one coordinated launch. Teams across South Africa, Australia and the Philippines worked through the night to bring it over the line.
-
-The teams have already polished the majority of the rough edges in a matter of hours. Unprecedented, and I continue to be impressed.
-
-Some of what comes next will be real niggles. Some of it will be that migration still underway. Our job is to listen closely (especially to the data), fix what is broken, and keep empowering the sensitive act of investing.
-
-What excites me is that we’re unlocking an absolutely insane cadence in an environment of high complexity (it’s really not as easy as it looks from the outside).
-
-A roadmap that used to look like three years can suddenly start looking like a few months.
-
-That kind of pace did not appear from nowhere.
-
-## Looking through the Telescope
-
-Earlier this year, Charles and the Group made the decision to acquire Telescope AI.
-
-I suspect we’ll look back on it as pivotal.
-
-Technically, yes, we procured a technology stack.
-
-But when one thinks about what we actually bought, it helps to think about the people first.
-
-A team of Australian pioneers with a serious drive to succeed.
-
-I’ve always said that where there’s a will, there’s a way. And this team has a very strong will.
-
-There was obviously a little bit of rapport that was built between us and Telescope before the acquisition, but Charles saw something well beyond the tech stack that others didn’t - a team of people that can figure sh!t out, with a fresh pair of eyes for good product.
-
-As [Charles wrote when the deal was announced](https://blogs.easyequities.co.za/the-savage-take-making-investment-intelligence-available-to-everyone), it was a conviction tested through product.
-
-The acquisition brought Telescope’s technology into the Group and Luc Pettett into the role of Chief AI Officer.
-
-They also arrived without the assumptions that naturally collect inside a company over time.
-
-That fresh perspective matters because speed is not only a technology problem. It is an organisational one.
-
-You can feel complexity collecting inside a company as it grows. There is always one more meeting, usually because a handover went wrong once and nobody remembers who is allowed to kill it.
-
-I had spoken about that same problem earlier in the year, when one of my former professors invited me back to the University of Pretoria to give [a guest lecture on Agile work](https://youtu.be/8TjvGYNMpTY) to his Honours class.
-
-It was a privilege (and slightly surreal) to return as a guest to a room I had once known as a student.
-
-Complexity grows much faster than the headcount suggests (this was essentially the point of my lecture).
-
-Over time, good ideas can end up travelling through so many meetings, handovers and permission gates that the original problem has changed before the solution arrives.
-
-We look after people’s money, so controls are essential. The difficult bit is noticing when a control stopped protecting a client and simply became part of the furniture.
-
-This launch brought together Telescope’s design discipline, our teams’ knowledge and AI-assisted building and testing. It required many capable people to move in the same direction without every decision travelling through the same narrow doorway.
-
-We’re still working through plenty of organisational complexity (obviously).
-
-Still, this launch proved that we can dismantle some of our own unnecessary bottlenecks - and that’s an achievement that I’m truly admiring - to a certain extent - and there is no easier way to put it - my flabbers are gasted.
-
-That is the feeling. The numbers give it a scoreboard.
-
-## Three years
-
-That old Investment Management part of my brain still wants a scoreboard behind the word “bullish”.
-
-One comparison in Charles’ FY2026 letter says enough.
-
-Three years ago, Easy Group spent R241 million to earn R238 million and lost R44 million.
-
-This year, it spent R328 million to earn R516 million and made R161 million.
-
-At Group level, headline earnings per share went from a loss of 2.05 cents in FY2023 to earnings of 5.47 cents this year.
-
-As Charles put it, we did not cut our way there. We served a great many more people for not many more rand.
-
-This is of course my grossly oversimplified takeaway.
-
-The numbers matter because they turn all of this talk about momentum into something measurable. The next question is what we do with it.
-
-## The next twelve months
-
-Today is mostly the skin. The journeys underneath are familiar (which was the point).
-
-The bit I’m itching for is the next twelve months.
-
-Better journeys. Fewer dead ends between products. Less of that feeling that you have somehow wandered into a different Easy.
-
-Working for EasyEquities has been an incredible privilege thus far.
-
-I’m grateful to be part of a team that challenges me honestly. I don’t always enjoy that in the moment (who does), but I’ve learned an enormous amount from it.
-
-Five years ago I joined a very different business. The numbers above say as much. Watching teams across three countries pull off this launch tells me we can keep changing as we grow.
-
-Now we have to turn that pace into better experiences for the people who trust us with their money.
-
-That is why I’m bullish.
-
-It has also been a long year.
-
-For now, though, I’m starting to focus my sights on spending time with Ashton and Micky, friends, family and resting well over the December holidays. Kicking it in KZN, Southbroom. Yass.
-
-So that we can come back to 2027 with a bang.
-
-Five years in, and I must say, with the greatest level of sincerity, I feel like this is just the beginning for EasyEquities.
+And if anybody asks what I do for a living, tell them I’m trying to keep things boring.
