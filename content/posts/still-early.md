@@ -24,17 +24,15 @@ So I’m sharing this on the 27th of December, as we head into 2027. My wife, Mi
 
 ## A December of firsts
 
-We’ve been on holiday in Southbroom, on the KZN South Coast. My mom and Gran joined us for ten days and got to know our son, Ash, in these very fleeting moments of him being a newborn.
+We’ve been on holiday in Southbroom, on the KZN South Coast. My mom and my gran joined us for ten days and got to know our son, Ash, in these very fleeting moments of him being a newborn.
 
-Gran is 90. It was her first time on the KZN coast.
+My gran is 90. It was her first time on the KZN coast.
 
-Lovness, our domestic helper and an absolute blessing in our lives, came down with us too. I was so pleased to find out that she was seeing the ocean for the first time.
+Loveness, our domestic helper and an absolute blessing in our lives, came down with us too. I was so pleased to find out that she was seeing the ocean for the first time.
 
 And so was Ash. (He’s doing well, I’m pleased to report.)
 
-They say it takes a tribe to raise a child. I’ve watched ours take turns with him so that Micky and I could catch a break from the demands of early parenthood.
-
-It wasn’t the only tribe I leaned on this year.
+They say it takes a tribe to raise a child. I’ve watched ours take turns with him so that Micky and I could catch a break from the demands of early parenthood… and it wasn’t the only tribe I leaned on this year.
 
 ## The post I meant to write
 
@@ -190,7 +188,7 @@ It’s also a very cool tech tale. Ash is going to hear it more than once.
 
 There’s something special about watching people see, for the first time, what you’ve been looking at for years.
 
-It was true of Gran, Lovness and the ocean. It’s been true of Telescope and our app.
+It was true of my gran, Loveness and the ocean. It’s been true of Telescope and our app.
 
 I’ve worked across the EasyEquities frontends for many years, so I can probably appreciate what they’ve done more than most. They arrived without our biases and bulldozed through problems we were convinced needed much bigger solutions. They’ve unified our user interfaces and challenged how we go about building software, which we’ll need if we want to stay competitive in South African and global fintech.
 
@@ -214,7 +212,7 @@ We’ve made it very easy to buy a share. I think our app hardly scratches the s
 
 That’s what I’d like to help bring front and centre next year.
 
-It’s a familiar feeling, losing someone and wanting to make something good out of what they left you with.
+Losing Buffett has been somewhat of a familiar feeling. I’d like to do right by him, and to see some of his influence find its way into the South African investment community.
 
 Here’s to 2027.
 
