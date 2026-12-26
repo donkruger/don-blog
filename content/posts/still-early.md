@@ -2,7 +2,7 @@
 title: EasyEquities, jou lekker ding!
 slug: still-early
 date: "2026-11-24"
-description: A few reflections on my fifth year at EasyEquities and a first for my gran at 90.
+description: Five years at EasyEquities and a question I thought I had a good answer to.
 thumbnail: /images/posts/still-early.webp
 ogImage: /images/og/still-early.jpg
 tags:
@@ -12,17 +12,23 @@ tags:
 
 I’ve come to realise that telling my friends and family I’m Head of Platform at EasyEquities is a remarkably effective way of explaining nothing about what I do for a living.
 
-You know that number you see when you open the EasyEquities app to check your total portfolio value? One of the microservices I look after works it out.
+So let me try again.
 
-I have very little say in whether it goes up or down. A pity, given the state of my own portfolio of late.
+You know that number you see when you open the EasyEquities app to check your total portfolio value? One of the microservices I look after works it out.
 
 If you’ve ever made an instant deposit and gone looking for a particular share or ETF to buy, you’ve used two other important parts of the platform my team and I look after.
 
-## The new look
+The peculiar thing about my job is that I can explain in excruciating detail how we arrive at your portfolio value.
 
-My life’s savings are invested through EasyEquities. So, if you’re curious as to what my total portfolio value is, you’ll find it in the very first screenshot below.
+I haven’t the foggiest idea what you’re saving for.
 
-Blurred out.
+## The first draft
+
+I started writing this on 24 November, five years into my time at EasyEquities. Our teams in South Africa, Australia and the Philippines had worked through the night to launch our new look across twelve websites, a rebuilt support portal and every app.
+
+I was so chuffed with how lekker the app looked that I took a few screenshots to show you.
+
+My life’s savings are invested through EasyEquities, by the way. That’s my portfolio in the first screenshot. You’ll notice there’s a limit to how personal I’m willing to get on this blog.
 
 <figure class="post-phone-gallery">
   <div
@@ -110,29 +116,17 @@ Blurred out.
   </figcaption>
 </figure>
 
-One of the things I’m particularly chuffed about is that we’re starting to call things what you’d call them.
-
-If you’re looking for a home loan, for example, you should be able to find “Get a home loan” without first having to know that we have a business called EasyMortgages.
-
-Painfully obvious when you write it out like that. Putting the word Easy in front of something doesn’t always make it easier to understand.
-
-I suppose I’ve done much the same thing by telling people I’m Head of Platform.
-
-It helps having a fresh pair of eyes around. When [Telescope AI](https://blogs.easyequities.co.za/the-savage-take-making-investment-intelligence-available-to-everyone) joined us this year, we got a whole team of Australians who hadn’t yet learnt which of our habits were supposed to be permanent.
-
-I only recently discovered that Althea, Telescope’s Head of Product, is also an artist. I got curious and took a gander at [her work](https://www.instagram.com/altheaschutte/).
-
-My flabbers were gasted.
-
-What you can’t see in those three screenshots is that our teams in South Africa, Australia and the Philippines worked through the night to launch twelve websites, a rebuilt support portal and every app in one go.
-
-That’s what I sat down to write about on 24 November.
-
 The very next day we had to take the app offline following an unrelated [cybersecurity incident](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026).
 
-There’s a substantial difference between choosing not to look at your portfolio for a week and being told you can’t. I had the benefit of knowing what was happening behind the scenes. Most of you didn’t.
+We spend a fair amount of time in the investment industry encouraging people to put money away for ten, twenty, thirty years.
 
-After nine consecutive days of 16- to 20-hour shifts, I remember sitting on my sofa at home when it finally sank in that we’d opened the app up again.
+What if the week we were offline was the week you’d spent all those years saving for?
+
+Knowing your money was accounted for would have been of little consolation if you needed it in your bank account that Friday.
+
+Which makes me all the more grateful to those of you who took the time to send us a kind message. I think you kept us going a little longer.
+
+I remember sitting on my sofa at home after nine consecutive days of 16- to 20-hour shifts. It had finally sunk in that we’d opened the app up again.
 
 I leant back, let out one massive sigh of relief and thought to myself…
 
@@ -140,38 +134,34 @@ I leant back, let out one massive sigh of relief and thought to myself…
 
 I got goosebumps.
 
-I wish it were as easy to introduce you to the people I spent those nine days with as it is to show you three screenshots. You’d understand why I came out of November feeling even more optimistic about EasyEquities than I went in.
+I wish it were as easy to introduce you to the people I spent those nine days with as it is to show you three screenshots. You’d understand why I’m so optimistic about the next five years at EasyEquities.
 
-To those of you who sent us a kind message along the way, thank you. I think you kept us going a little longer.
+## Ten days in Southbroom
 
-## Southbroom
+It’s all very well for me to wonder what you’re saving for. I suspect if you’d asked me the same question a few weeks ago I’d have said “financial independence” and felt quite satisfied with my answer.
 
-I’ve now had the better part of two weeks to rest in Southbroom with Micky and Ash. Yass.
+Which, I’ve just realised, is about as descriptive as “Head of Platform”.
 
-My mom and Gran joined us for ten days. Four generations of us on the KZN South Coast.
+Financial independence to do *what*, Don?
 
-Gran is 90 and had never been to the KZN coast. The whole tropical affair was as new to her as it was to Ash.
+I’ve spent the better part of the last two weeks in Southbroom with Micky and Ash. My mom and Gran joined us for ten days.
 
-When you’ve just had a baby you find yourself making quite a fuss over all his firsts.
+Four generations of us on the KZN South Coast.
 
-It hadn’t occurred to me that one of Ash’s firsts would be one of Gran’s too.
+Gran is 90 and had never been down to this part of the world. The whole tropical affair was as new to her as it was to Ash.
 
-What a privilege.
+When you’ve just had a baby you find yourself making quite a fuss over all his firsts. It hadn’t occurred to me that one of Ash’s firsts would be one of Gran’s too.
 
-## 27
+It was also Micky’s first Christmas as a mom. She recently turned 27.
 
-I’m a little superstitious about the number 27.
+I’m a little superstitious about that number. Somebody very dear to me died at 27 and I’ve tried for a long time to look at it in a different light.
 
-Somebody very dear to me died at 27. I’ve tried for a long time to look at that number in a different light.
+I quite like what I get to associate it with now.
 
-Micky recently turned 27.
+And here I am, sharing this on the 27th of December, a few days shy of 2027.
 
-I quite like that when I think of 27 now, I also get to think of my wife’s first Christmas as a mom.
+(I did have a say in one of those dates.)
 
-I’m sharing this on the 27th of December, a few days shy of 2027.
+So, what am I saving for?
 
-Quite the coincidence.
-
-(Well… I did pick the date.)
-
-Here’s to a few more firsts in 2027. Especially for Gran.
+Amongst other things… another ten days like those.
