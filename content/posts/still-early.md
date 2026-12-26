@@ -10,7 +10,7 @@ tags:
   - work
 ---
 
-I’ve come to realise that telling my friends and family I’m Head of Platform at EasyEquities is a remarkably effective way of getting out of explaining what I do for a living.
+I’ve come to realise that telling my friends and family I’m Head of Platform at EasyEquities is a remarkably effective way of explaining nothing about what I do for a living.
 
 So let me try again…
 
