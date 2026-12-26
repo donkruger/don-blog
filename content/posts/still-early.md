@@ -18,11 +18,11 @@ Because Beatri was 27 when she passed away. I think back fondly of her. Often. A
 
 I know there’s probably some stigma around the word “manifesting”. I do feel, though, that I’ve taken what was once a source of pain and turned it into something positive. When I see the number now, I find myself reflecting on life, death and loss, and somehow I come away grateful.
 
-So I’m sharing this on the 27th of December, as we head into 2027. My wife, Micky, also turned 27 this month.
+So I’m sharing this on the 27th of December, as we head into 2027, eleven days after Micky turned 27.
 
 ## A December of firsts
 
-We’ve been on holiday in Southbroom, on the KZN South Coast. My mom and my gran joined us for ten days and got to know our son, Ash, in these very fleeting moments of him being a newborn.
+We’ve been on holiday in Southbroom, on the KZN South Coast. My mom and my gran joined us for ten days and got to know Ash in these very fleeting moments of him being a newborn.
 
 My gran is 90. It was her first time on the KZN coast.
 
