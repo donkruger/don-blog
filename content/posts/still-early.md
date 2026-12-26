@@ -2,7 +2,7 @@
 title: EasyEquities, jou lekker ding!
 slug: still-early
 date: "2026-11-24"
-description: What I actually do all day, and the week everybody noticed
+description: Five years at EasyEquities, nine very long days and a first for my gran at 90.
 thumbnail: /images/posts/still-early.webp
 ogImage: /images/og/still-early.jpg
 tags:
@@ -10,47 +10,63 @@ tags:
   - work
 ---
 
-*First published on 24 November 2026. Rewritten, and cut down a lot, in December.*
+I’ve come to realise that telling my friends and family I’m Head of Platform at EasyEquities is a remarkably effective way of getting out of explaining what I do for a living.
 
-Ask my friends and family what I do for a living and you’ll probably hear “something at EasyEquities”.
+So let me try again…
 
-That’s on me. “Head of Platform” explains nothing.
+I look after a few important parts of the platform.
 
-So here is my best attempt. I help look after the part of EasyEquities you’re not supposed to think about. You open the app, buy a small piece of Amazon, close it and get on with your day. If you never wondered how that worked, we did our job.
+You know that number you see when you open the EasyEquities app to check your total portfolio value? The little bit of software that works it out is one of the microservices I look after.
 
-Then, on 25 November, everybody wondered.
+I have very little say in whether it goes up or down. A pity, given the state of my own portfolio of late.
+
+My life’s savings are invested through EasyEquities too.
+
+On 24 November I sat down to write about my fifth year at EasyEquities and show you how lekker the new app looks.
+
+The very next day we had to take it offline.
 
 (I’m speaking for myself here, not for EasyEquities.)
 
 ## So, what happened?
 
-Our new look went live on 24 November and I had started writing a very cheerful post about it. A day later we found unauthorised access to our cloud environment.
-
-We shut the attacker out and took the platforms offline ourselves while we checked everything. The core platforms were back by 2 December.
+We discovered unauthorised access to our cloud environment on 25 November. We shut the attacker out and took the platforms offline as a precaution.
 
 **Was it the rebrand?** No. The timing was just spectacularly bad.
 
-**Is my money safe?** Yes. No client money was paid out to the attacker and no assets left the platform. Whole shares and ETFs are [held separately from EasyEquities’ own assets](https://support.easyequities.co.za/support/solutions/articles/5000620467-how-your-cash-and-investments-are-protected), and client positions were matched against the custodian’s records. My own life’s savings live in there too, so this one is personal.
+**Is my money safe?** Yes. EasyEquities [reported](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026) that no client money was paid out to the attacker and no assets left the platform. Client positions matched the records held by our custodian and Strate. If you’ve ever wondered [who actually holds your shares](https://support.easyequities.co.za/support/solutions/articles/5000620467-how-your-cash-and-investments-are-protected), it’s well worth a read.
 
-**Was anybody affected?** Potentially, yes. The estimate is 0.015% of about 3.2 million registered accounts, and those clients are being told directly. It’s a tiny percentage. It’s also hundreds of real people.
+**Were any accounts affected?** In its December update, EasyEquities estimated that 0.015% of roughly 3.2 million registered accounts were potentially affected. That’s a very small percentage until you do the maths. It’s several hundred accounts.
 
-**Why did it take a week?** Keys, passwords and credentials had to be reset, the login service rebuilt and every connection reissued before the doors could open again. Slow was the responsible option.
+**Why did it take a week?** Among other things, we rebuilt the login service, reset credentials and checked client holdings against independent records before bringing the core platforms back online on 2 December.
 
-The official version [lives here](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), so I’ll leave the rest to it.
+Having studied Investment Management, I could give you a fairly long-winded explanation as to why you needn’t look at your portfolio every day.
 
-## What was that like?
+There’s a substantial difference, though, between deciding not to look at your portfolio for a week and being told you can’t.
 
-In May I stood in front of an Honours class at the University of Pretoria and [told them](https://youtu.be/8TjvGYNMpTY) there is, strictly speaking, no playbook for a cyberattack. You do what you can, you try to create order, and you solve problems as they land.
+And if you needed to withdraw money that week, knowing it was all accounted for didn’t get it into your bank account.
 
-An easy thing to say with eight Cadburys on the table.
+## What was it like on the other side?
 
-Six months later I got to test the theory. For me it was nine days in a row of 16- to 20-hour shifts, and I was far from the only one.
+In May, one of my former professors invited me back to the University of Pretoria to [give a guest lecture](https://youtu.be/8TjvGYNMpTY) to his Honours class.
 
-Then I was on my sofa at home. The digital demons were out and the app was open again. I leaned back, let out one massive sigh of relief and thought, “What a team!”
+I took along eight Cadbury chocolates to bribe the students into asking good questions. (I did point out that, being rather fond of chocolate myself, I had a vested interest in finding fault with their questions.)
+
+One of the examples I used to explain how people go about creating some semblance of order out of absolute chaos was, of all things, a cyberattack.
+
+Six months later I was in the thick of one.
+
+For me that meant nine consecutive days of 16- to 20-hour shifts. There were sleepless nights for a great many of us.
+
+To those of you who took the time to send us a kind message, thank you. I think you kept us going a little longer.
+
+I remember sitting on my sofa at home after those nine days. We’d spent the better part of them purging digital demons and it finally sank in that we’d opened the app up again.
+
+I leant back, let out one massive sigh of relief and thought to myself…
+
+*What a team!*
 
 I got goosebumps.
-
-We also had help. Kind messages kept arriving from people looking in from the outside. I think they kept the team going a little longer. If you sent one, thank you. And if you’ve ever wondered whether a short message to somebody having a hard week makes any difference, it does.
 
 <figure class="post-figure post-figure--stand">
   <img
@@ -62,15 +78,21 @@ We also had help. Kind messages kept arriving from people looking in from the ou
     decoding="async"
   />
   <figcaption>
-    <span class="post-figure__caption">The picture that has felt closest to these past few weeks.</span>
+    <span class="post-figure__caption">Those nine days in a picture.</span>
   </figcaption>
 </figure>
 
-[Carel wrote](https://cnandco.com/2026/12/02/leaving-x-not-the-conversation/) that “an organisation’s past achievements do not excuse its present failures. Equally, its present failures do not invalidate everything it has achieved.”
+[Carel put it rather well](https://cnandco.com/2026/12/02/leaving-x-not-the-conversation/): “An organisation’s past achievements do not excuse its present failures. Equally, its present failures do not invalidate everything it has achieved.”
 
-I’m holding on to both halves of that. The first half is the one worth rereading.
+I came out of those nine days considerably more bullish on EasyEquities than I went in.
 
-## Why was I so cheerful about a new look?
+I also had the benefit of spending them alongside the people getting us back online. Had I spent them on the other end of the app trying to get my money out, I suspect I’d have had a very different opinion of those same nine days.
+
+(Bullish on the company and its people. This is not a nudge to buy our shares.)
+
+## Anyway… the app
+
+Having finally explained to my family what I do for a living, I’ve gone and blurred out my total portfolio value in the very first screenshot.
 
 <figure class="post-phone-gallery">
   <div
@@ -158,66 +180,56 @@ I’m holding on to both halves of that. The first half is the one worth rereadi
   </figcaption>
 </figure>
 
-Because the best part of it is what we’re taking away.
+One of the things I’m particularly chuffed about is that we’re starting to call things what you’d call them.
 
-Someone looking for a home loan should be able to find “Get a home loan” without knowing that EasyMortgages exists. Painfully obvious when you write it out like that. But putting the word Easy in front of something doesn’t always make it easier to understand.
+If you’re looking for a home loan, for example, you should be able to find “Get a home loan” without first having to know that we have a business called EasyMortgages.
 
-I wrote about simple subtractions in [When Peyotes Bloom](/posts/closing-out-my-20s/). Back then it was our TV and my mother’s garage. Turns out it works on an app too.
+Painfully obvious when you write it out like that. Putting the word Easy in front of something doesn’t always make it easier to understand.
 
-Did everybody love it? No. The occasional person decided a new font marks the end of civilisation. My colleague Althea put it best: code ships in a day… users’ brains migrate over weeks.
+I suppose I’ve done much the same thing by telling people I’m Head of Platform.
 
-And yes, for now it’s mostly a new skin. The journeys underneath were built by teams who were hard at work long before this launch. What got me was how it went out the door: twelve websites, a rebuilt support portal and every app, in one go, by teams in South Africa, Australia and the Philippines.
+It helps having a fresh pair of eyes around. When [Telescope AI](https://blogs.easyequities.co.za/the-savage-take-making-investment-intelligence-available-to-everyone) joined us this year, we got a whole team of Australians who hadn’t yet learnt which of our habits were supposed to be permanent.
+
+I only recently discovered that Althea, Telescope’s Head of Product, is also an artist. I got curious and took a gander at [her work](https://www.instagram.com/altheaschutte/).
 
 My flabbers were gasted.
 
-## How does a big company pull that off?
+For the most part you still find your way around the app as you did before. A lot of very good work had gone into that long before Telescope arrived.
 
-Usually it doesn’t.
+What you couldn’t see from your phone was that teams in South Africa, Australia and the Philippines had worked through the night to launch twelve websites, a rebuilt support portal and every app in one go.
 
-Put three people in a room and there are three lines of communication between them. Put ten in and there are forty-five. Good ideas end up travelling through so many meetings and handovers that the problem has changed before the solution arrives.
+That was the achievement I’d sat down to write about in November. I thought we were done with the all-nighters.
 
-We look after people’s money, so some of that friction has to stay (I’m not about to argue against controls after November). The difficult bit is noticing when a control stopped protecting a client and simply became part of the furniture.
+I have a newborn son. I don’t know who I was kidding.
 
-That’s why I think acquiring Telescope AI will turn out to be pivotal. We got their technology. We also got a small Australian team who hadn’t yet learnt which of our habits were supposed to be permanent.
+## Southbroom
 
-A small team can remind a big one how to move. A big one knows what you’re not allowed to break. Somebody’s life savings, for one.
+I’ve now had the better part of two weeks to rest in Southbroom with Micky and Ash. Yass.
 
-## Am I still bullish?
+My mom and Gran joined us for ten days. Four generations of us on the KZN South Coast.
 
-Yes. (On the company and its people. This is not a nudge to buy our shares.)
+Gran is 90 and had never been to the KZN coast. The whole tropical affair was as new to her as it was to Ash.
 
-Three years ago Easy Group lost R44 million. This year it made R161 million. That was for the year to the end of August, so it can’t tell you what November cost us. It does tell you what kind of shape we were in when it arrived.
+When you’ve just had a baby you find yourself making quite a fuss over all his firsts.
 
-But the numbers aren’t really the reason. That moment on the sofa is a big part of it. The rest is time.
+It hadn’t occurred to me that one of Ash’s firsts would be one of Gran’s too.
 
-Every now and then somebody tells me investing is just gambling. I can see it from a distance. A phone screen and a moving number.
+What a privilege.
 
-The difference is time. Gambling wants you back tonight. Investing would like to be left alone for thirty years (and I’d be wary of anybody who promises you a shortcut).
-
-I own a Peyote the size of a marble that may only flower when I’m sixty, so I’ve made my peace with slow.
-
-Trust grows on that same clock. In November we asked people for a lot of it all at once. Now we earn it the slow way: say what happened, fix it, and then do what we said we’d do, for years.
-
-## Did I get some rest?
-
-I did. About two weeks of it, in Southbroom with Micky and Ash. Yass.
-
-My mom and my gran joined us for ten days. Gran is ninety and had never been to the KZN coast, so the tropical air was completely new to her.
-
-She got to experience it with Ash. One of them is ninety, the other is still counting in weeks, and both were seeing it for the first time.
-
-I’ve thought about that more than I’ve thought about work. What a privilege.
-
-## And 2027?
+## 27
 
 I’m a little superstitious about the number 27.
 
-I lost somebody dear to me when they were 27, and I’ve tried to look at that number in a different light ever since.
+Somebody very dear to me died at 27. I’ve tried for a long time to look at that number in a different light.
 
-Lately it has been turning up in good places. Micky just turned 27. I’m sharing this on the 27th. And next year has it built in.
+Micky recently turned 27.
 
-I know it’s only a number. It still feels important to me, so I’m choosing to take it as a good sign.
+I quite like that when I think of 27 now, I also get to think of my wife’s first Christmas as a mom.
 
-My wish for the year is a modest one. A few months ago I wrote that boredom is a powerful commodity, and I’d like the platform to be wonderfully boring. You open the app, you do your thing, you close it, and you don’t think about us at all.
+I’m sharing this on the 27th of December, a few days shy of 2027.
 
-And if anybody asks what I do for a living, tell them I’m trying to keep things boring.
+Quite the coincidence.
+
+(Well… I did pick the date.)
+
+Here’s to a few more firsts in 2027. Especially for Gran.
