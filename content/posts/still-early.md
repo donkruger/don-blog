@@ -12,15 +12,13 @@ tags:
 
 I don’t tell many people about my superstition around the number 27. I wouldn’t consider myself a particularly superstitious person either.
 
-But sometimes life gives us an opportunity to attach meaning to things.
+But sometimes life gives us an opportunity to attach meaning to things. Why 27?
 
-I once lost someone very dear to me when she was 27. I won’t go into the details, but I always think fondly of her.
+Because Beatri was 27 when she passed away. I think back fondly of her. Often. And I think she would have liked that.
 
 I know there’s probably some stigma around the word “manifesting”. I do feel, though, that I’ve taken what was once a source of pain and turned it into something positive. When I see the number now, I find myself reflecting on life, death and loss, and somehow I come away grateful.
 
 So I’m sharing this on the 27th of December, as we head into 2027. My wife, Micky, also turned 27 this month.
-
-(I did pick the date. I can’t take credit for the other two.)
 
 ## A December of firsts
 
