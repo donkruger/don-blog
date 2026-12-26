@@ -30,7 +30,7 @@ We shut the attacker out and took the platforms offline ourselves while we check
 
 **Was it the rebrand?** No. The timing was just spectacularly bad.
 
-**Is my money safe?** Based on the investigation so far, yes. No client money was paid out to the attacker and no assets left the platform. Whole shares and ETFs are [held separately from EasyEquities’ own assets](https://support.easyequities.co.za/support/solutions/articles/5000620467-how-your-cash-and-investments-are-protected), and client positions were matched against the custodian’s records. My own life’s savings live in there too, so this one is personal.
+**Is my money safe?** Yes. No client money was paid out to the attacker and no assets left the platform. Whole shares and ETFs are [held separately from EasyEquities’ own assets](https://support.easyequities.co.za/support/solutions/articles/5000620467-how-your-cash-and-investments-are-protected), and client positions were matched against the custodian’s records. My own life’s savings live in there too, so this one is personal.
 
 **Was anybody affected?** Potentially, yes. The estimate is 0.015% of about 3.2 million registered accounts, and those clients are being told directly. It’s a tiny percentage. It’s also hundreds of real people.
 
