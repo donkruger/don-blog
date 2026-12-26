@@ -2,7 +2,7 @@
 title: EasyEquities, jou lekker ding!
 slug: still-early
 date: "2026-12-27"
-description: A number I’m superstitious about, a December of firsts and a team I’ll never forget.
+description: A December of firsts, and a team I’ll never forget.
 thumbnail: /images/posts/still-early.webp
 ogImage: /images/og/still-early.jpg
 tags:
