@@ -226,6 +226,6 @@ That’s what I’d like to help bring front and centre next year.
 
 Losing Buffett has been somewhat of a familiar feeling. I’d like to do right by him, and to see some of his influence find its way into the South African investment community.
 
-Here’s to 2027.
+Here’s to honouring the investment greats by putting what they taught us into practice. To seeing with fresh eyes what we’ve been looking at for years. And to 2027.
 
 I’ve got a good feeling about that number.
