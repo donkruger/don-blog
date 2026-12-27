@@ -34,7 +34,7 @@ They say it takes a tribe to raise a child. I’ve watched ours take turns with 
 
 It got me thinking of a quote from a friend of mine, Zach Wolpe, "the highest calling of man is love & purpose." It's a quote I've carried with me for years. Am I happy with the the prospect? Certainly. Has my happiness plumetted? Actually, no. With that said though, I feel the difficult bits are still ahead. They must be...
 
-That said though, the family tribe was not the only tribe I leaned on this year.
+Moreover, it is worth appreciating that the family tribe was not the only tribe I leaned on this year.
 
 ## The post I meant to write
 
@@ -210,11 +210,15 @@ On 1 December, while we still had our heads down, Warren Buffett died. He was 96
 
 The greatest of all time, if you ask me.
 
-I studied investment management, and to me he’s one of the pillars separating investing from gambling. He once [described speculation](https://berkshirehathaway.com/2000ar/2000letter.html) as an activity “in which the focus is not on what an asset will produce but rather on what the next fellow will pay for it”.
+I spent a fair bit of time during my first degrees studying Benjamin Graham and how Buffett put his ideas about value investing to work. I appreciated the distinction between investing and speculation then. I appreciate it a little differently now that I help build an app where you can buy a share in a few taps.
 
-He helped show that investing could be treated as a science.
+First, think like an owner. If you bought the whole business, what would you expect it to earn for you over time? In [his 2000 letter](https://www.berkshirehathaway.com/2000ar/2000letter.html), Buffett drew the distinction this way: a speculator thinks about what the next person will pay; an investor thinks about what the asset will produce.
 
-From a distance, I can see why investing and gambling get lumped together. There’s a phone, a moving number and the temptation to check it again. But a share is a piece of a business. I’d love for it to be as easy to find out how that business makes its money as it is to find out what its share price did today.
+Second, cheap isn’t the same as good value. Buffett [credited Charlie Munger](https://www.berkshirehathaway.com/letters/1989.html) with seeing early on that it’s better to buy a wonderful company at a fair price than a fair company at a wonderful price. A low price won’t make a bad business any better.
+
+Third, leave yourself a [margin of safety](https://www.berkshirehathaway.com/letters/1992.html). That’s Graham coming through again. What you think the business is worth is an estimate, so leave a gap between that estimate and what you’re willing to pay. If you have to be right about everything for the price to make sense, it’s not much of a bargain.
+
+From a distance, I can see why investing and gambling get lumped together. There’s a phone, a moving number and the temptation to check it again. I’d love for it to be as easy to find out how the business makes its money as it is to find out what its share price did today.
 
 We’ve made it very easy to buy a share. I think our app hardly scratches the surface of giving people the science to decide whether they should.
 
