@@ -30,7 +30,11 @@ Loveness, our domestic helper and an absolute blessing in our lives, came down w
 
 And so was Ash. (He’s doing well, I’m pleased to report.)
 
-They say it takes a tribe to raise a child. I’ve watched ours take turns with him so that Micky and I could catch a break from the demands of early parenthood… and it wasn’t the only tribe I leaned on this year.
+They say it takes a tribe to raise a child. I’ve watched ours take turns with him so that Micky and I could catch a break from the demands of early parenthood… (literally catching a few extra Z's in the early morning snooze)... parenting is indeed difficult. I recently read a research article explaining that the average parent experiences a reduction in average happiness in the life phase of raising kids, but a deeper sense of love, meaning and purpose. 
+
+It got me thinking of a quote from a friend of mine, Zach Wolpe, "the highest calling of man is love & purpose." It's a quote I've carried with me for years. Am I happy with the the prospect? Certainly. Has my happiness plumetted? Actually, no. With that said though, I feel the difficult bits are still ahead. They must be...
+
+That said though, the family tribe was not the only tribe I leaned on this year.
 
 ## The post I meant to write
 
@@ -136,7 +140,7 @@ The very next day, we had to take the app offline.
 
 Many details about our cybersecurity incident [have been published](https://www.easyequities.co.za/support/crucial-easyequities-documents/security-incident-november-2026), and I’m not writing about what happened.
 
-I will say that it came at a time when companies across the globe are being attacked left, right and centre. If you haven’t read about ARTEX, I recommend looking into it. It’s an AI tool intended for authorised security testing, and in November [the FBI warned](https://www.ic3.gov/CSA/2026/261113.pdf) that attackers were using it against organisations around the world. (I mention it for context. I’m not saying it’s what hit us.)
+I will say that it came at a time when companies across the globe are being attacked left, right and centre. If you haven’t read about ARTEX, I recommend looking into it. It’s an AI tool intended for authorised security testing, and in November [the FBI warned](https://www.ic3.gov/CSA/2026/261113.pdf) that attackers were using it against organisations around the world. (I mention it for context. I’m not saying it’s what hit us. But my personal opinion is it may very likely have played a role.)
 
 This is the new reality of building sensitive software. In many ways, it’s fighting AI with AI.
 
@@ -148,7 +152,7 @@ Six months later, I got to find out how true that was.
 
 For more than ten consecutive days, we worked 16- to 20-hour shifts against a threat that was, at first, largely unknown to us. While some of us worked on systems, others were dealing with stakeholders and regulators.
 
-People didn’t ask questions. They put their heads down and solved one problem after the next until we could bring our systems back up securely.
+Our team didn’t ask questions. They put their heads down and solved one problem after the next until we could bring our systems back up securely.
 
 I’ve been calling it purging digital demons.
 
@@ -186,9 +190,13 @@ It’s also a very cool tech tale. Ash is going to hear it more than once.
 
 There’s something special about watching people see, for the first time, what you’ve been looking at for years.
 
-It was true of my gran, Loveness and the ocean. It’s been true of Telescope and our app.
+It was true of my gran, Loveness and the ocean. And it’s also been true for our Telescope team and the EasyEquities app.
 
 I’ve worked across the EasyEquities frontends for many years, so I can probably appreciate what they’ve done more than most. They arrived without our biases and bulldozed through problems we were convinced needed much bigger solutions. They’ve unified our user interfaces and challenged how we go about building software, which we’ll need if we want to stay competitive in South African and global fintech.
+
+Take home loans. If that’s what you’re after, you should be able to find “Get a home loan” without first knowing we have a business called EasyMortgages. After five years at EasyEquities, I think I’m allowed to say this: putting “Easy” in front of something doesn’t always make it easier to find.
+
+There’s a knack to making the app feel like one place without making people learn it all over again. Most of the journeys are still familiar, and that owes a great deal to the teams who built them long before Telescope arrived.
 
 After everything that’s happened this year, it still feels very much like the beginning for EasyEquities.
 
@@ -205,6 +213,8 @@ The greatest of all time, if you ask me.
 I studied investment management, and to me he’s one of the pillars separating investing from gambling. He once [described speculation](https://berkshirehathaway.com/2000ar/2000letter.html) as an activity “in which the focus is not on what an asset will produce but rather on what the next fellow will pay for it”.
 
 He helped show that investing could be treated as a science.
+
+From a distance, I can see why investing and gambling get lumped together. There’s a phone, a moving number and the temptation to check it again. But a share is a piece of a business. I’d love for it to be as easy to find out how that business makes its money as it is to find out what its share price did today.
 
 We’ve made it very easy to buy a share. I think our app hardly scratches the surface of giving people the science to decide whether they should.
 
