@@ -198,9 +198,9 @@ Take home loans. If that’s what you’re after, you should be able to find “
 
 There’s a knack to making the app feel like one place without making people learn it all over again. Most of the journeys are still familiar, and that owes a great deal to the teams who built them long before Telescope arrived.
 
-After everything that’s happened this year, it still feels very much like the beginning for EasyEquities.
-
 There are many challenges ahead. But I’m confident we’ll have the patience to listen to the right people, and make the right decisions, to deliver a world-class investment experience.
+
+I mean this sincerely: I’m extremely bullish about where EasyEquities is headed, and I think it’s still early for us.
 
 (I’m speaking for myself here, and this is not a nudge to buy our shares.)
 
