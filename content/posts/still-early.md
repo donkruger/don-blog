@@ -134,7 +134,7 @@ I’d also written a good deal about Althea, Telescope’s Head of Product, afte
 
 We launched on 24 November.
 
-The very next day, we had to take the app offline.
+Soon after, we had to take the app offline.
 
 ## No playbook
 
