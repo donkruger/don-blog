@@ -36,12 +36,12 @@ type DotEntry = { dot: HTMLElement; heading: HTMLElement; top: number };
  * motif (rail + traveling line + lit nodes) without any dates or labels —
  * it's ambient scroll furniture, not a real timeline.
  *
- * Also drives the essay body's reveal: every direct child of
+ * Also drives the desktop essay body's reveal: every direct child of
  * `.post-article__inner` sits at partial opacity/blur by default and clears
  * to fully visible while its top crosses the bottom band of the viewport
  * (`top 98%` → `top 70%`) — everything above that band is always fully
- * opaque, so the animation never fights reading. No-JS and reduced-motion
- * readers always see fully readable, fully lit content.
+ * opaque, so the animation never fights reading. On mobile, with reduced
+ * motion or without JavaScript, the article text stays fully visible.
  */
 export function initPostSpine(root: HTMLElement = document.body) {
   const mm = createMotionMedia();
@@ -50,6 +50,7 @@ export function initPostSpine(root: HTMLElement = document.body) {
     motionQueries,
     (context: MotionContext) => {
       const { isDesktop, reduceMotion } = context.conditions ?? {};
+      if (!isDesktop) return;
 
       const inner = root.querySelector<HTMLElement>(".post-article__inner");
       if (!inner) return;
@@ -66,7 +67,7 @@ export function initPostSpine(root: HTMLElement = document.body) {
       let progressEl: HTMLElement | null = null;
       let dotEntries: DotEntry[] = [];
 
-      if (isDesktop && headings.length) {
+      if (headings.length) {
         const spine = document.createElement("div");
         spine.className = "spine";
         spine.setAttribute("aria-hidden", "true");

@@ -28,7 +28,7 @@ My gran is 90. It was her first time on the KZN coast.
 
 Loveness, our domestic helper and an absolute blessing in our lives, came down with us too. I was so pleased to find out that she was seeing the ocean for the first time.
 
-And so was Ash. (He’s doing well, I’m pleased to report.)
+It was Ash’s first time at the ocean, too. (He’s doing well, I’m happy to report.)
 
 They say it takes a tribe to raise a child. I’ve watched ours take turns with him so that Micky and I could catch a break from the demands of early parenthood… (literally catching a few extra Z's in the early morning snooze)... parenting is indeed difficult. I recently read a research article explaining that the average parent experiences a reduction in average happiness in the life phase of raising kids, but a deeper sense of love, meaning and purpose. 
 
@@ -190,7 +190,7 @@ It’s also a very cool tech tale. Ash is going to hear it more than once.
 
 There’s something special about watching people see, for the first time, what you’ve been looking at for years.
 
-It was true of my gran, Loveness and the ocean. And it’s also been true for our Telescope team and the EasyEquities app.
+Watching Loveness see the ocean for the first time and my gran discover the KZN coast at 90 made a familiar place feel new to me again. Our Telescope team did something similar at work: they made me take a second look at parts of the EasyEquities app I’d grown used to.
 
 I’ve worked across the EasyEquities frontends for many years, so I can probably appreciate what they’ve done more than most. They arrived without our biases and bulldozed through problems we were convinced needed much bigger solutions. They’ve unified our user interfaces and challenged how we go about building software, which we’ll need if we want to stay competitive in South African and global fintech.
 
